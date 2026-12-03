@@ -1,4 +1,4 @@
-# Hi, I'm AbdiFathah 👋
+# Hi, I'm AbdiFathah 🤖
 
 Cloud & Infrastructure Specialist at **UCL** in London, about 10 years in. Most days I'm building on AWS and Azure, handling security incidents, and sorting out identity and access.
 
